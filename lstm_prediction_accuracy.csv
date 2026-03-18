@@ -1,0 +1,8 @@
+자산,MAE,RMSE,상관계수
+DM Stocks,3.69%,6.28%,0.1340
+EM Stocks,4.83%,6.91%,-0.2760
+Korea Stocks,8.03%,8.72%,-0.2898
+Global Corp IG,0.95%,1.17%,-0.0214
+Global Corp HY,1.37%,1.68%,0.0381
+Global Treasury,1.00%,1.15%,-0.0876
+Korea Corp,0.47%,0.55%,0.5078

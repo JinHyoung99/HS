@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Output files (선택적으로 제외, 필요시 주석 해제)
+# *.png
+# *.csv
+# rebalancing_history_realistic_costs.csv
+# portfolio_tracking_realistic_costs.csv
+# performance_summary_realistic_costs.csv
+# tangency_daily_returns.csv
+# tangency_performance_comparison.csv
+# transaction_cost_summary_realistic.csv
+
+# Documents
+*.pdf
+*.pptx
+*.xlsx
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
